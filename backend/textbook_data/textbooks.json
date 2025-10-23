@@ -1,0 +1,113 @@
+{
+  "classes": [
+    {
+      "class": "1",
+      "books": [
+        { "name": "Tamil & English", "file": "pdfs/class1/tamil_english.pdf" },
+        { "name": "EVS & Mathematics", "file": "pdfs/class1/evs_math.pdf" }
+      ]
+    },
+    {
+      "class": "2",
+      "books": [
+        { "name": "Tamil & English", "file": "pdfs/class2/tamil_english.pdf" },
+        { "name": "EVS & Mathematics", "file": "pdfs/class2/evs_math.pdf" }
+      ]
+    },
+    {
+      "class": "3",
+      "books": [
+        { "name": "Tamil & English", "file": "pdfs/class3/tamil_english.pdf" },
+        { "name": "Science, Mathematics & Social Science", "file": "pdfs/class3/science_math_social.pdf" }
+      ]
+    },
+    {
+      "class": "4",
+      "books": [
+        { "name": "Tamil & English", "file": "pdfs/class4/tamil_english.pdf" },
+        { "name": "Science, Mathematics & Social Science", "file": "pdfs/class4/science_math_social.pdf" }
+      ]
+    },
+    {
+      "class": "5",
+      "books": [
+        { "name": "Tamil & English", "file": "pdfs/class5/tamil_english.pdf" },
+        { "name": "Science, Mathematics & Social Science", "file": "pdfs/class5/science_math_social.pdf" }
+      ]
+    },
+    {
+      "class": "6",
+      "books": [
+        { "name": "Tamil & English", "file": "pdfs/class6/tamil_english.pdf" },
+        { "name": "Science & Social Science", "file": "pdfs/class6/science_social.pdf" },
+        { "name": "Mathematics", "file": "pdfs/class6/math.pdf" }
+      ]
+    },
+    {
+      "class": "7",
+      "books": [
+        { "name": "Tamil & English", "file": "pdfs/class7/tamil_english.pdf" },
+        { "name": "Science & Social Science", "file": "pdfs/class7/science_social.pdf" },
+        { "name": "Mathematics", "file": "pdfs/class7/math.pdf" }
+      ]
+    },
+    {
+      "class": "8",
+      "books": [
+        { "name": "Tamil & English", "file": "pdfs/class8/tamil_english.pdf" },
+        { "name": "Science & Social Science", "file": "pdfs/class8/science_social.pdf" },
+        { "name": "Mathematics", "file": "pdfs/class8/math.pdf" }
+      ]
+    },
+    {
+      "class": "9",
+      "books": [
+        { "name": "Tamil", "file": "pdfs/class9/tamil.pdf" },
+        { "name": "English", "file": "pdfs/class9/english.pdf" },
+        { "name": "Science", "file": "pdfs/class9/science.pdf" },
+        { "name": "Mathematics", "file": "pdfs/class9/math.pdf" },
+        { "name": "Social Science", "file": "pdfs/class9/social.pdf" }
+      ]
+    },
+    {
+      "class": "10",
+      "books": [
+        { "name": "Tamil", "file": "pdfs/class10/tamil.pdf" },
+        { "name": "English", "file": "pdfs/class10/english.pdf" },
+        { "name": "Science", "file": "pdfs/class10/science.pdf" },
+        { "name": "Mathematics", "file": "pdfs/class10/math.pdf" },
+        { "name": "Social Science", "file": "pdfs/class10/social.pdf" }
+      ]
+    },
+    {
+      "class": "11",
+      "books": [
+        { "name": "Tamil", "file": "pdfs/class11/tamil.pdf" },
+        { "name": "English", "file": "pdfs/class11/english.pdf" },
+        { "name": "Mathematics", "file": "pdfs/class11/math.pdf" },
+        { "name": "Physics", "file": "pdfs/class11/physics.pdf" },
+        { "name": "Chemistry", "file": "pdfs/class11/chemistry.pdf" },
+        { "name": "Computer Science", "file": "pdfs/class11/computerscience.pdf" },
+        { "name": "Commerce", "file": "pdfs/class11/commerce.pdf" },
+        { "name": "Economics", "file": "pdfs/class11/economics.pdf" },
+        { "name": "Botany", "file": "pdfs/class11/botany.pdf" },
+        { "name": "Zoology", "file": "pdfs/class11/zoology.pdf" }
+      ]
+    },
+    {
+      "class": "12",
+      "books": [
+        { "name": "Tamil", "file": "pdfs/class12/tamil.pdf" },
+        { "name": "English", "file": "pdfs/class12/english.pdf" },
+        { "name": "Mathematics", "file": "pdfs/class12/math.pdf" },
+        { "name": "Physics", "file": "pdfs/class12/physics.pdf" },
+        { "name": "Chemistry", "file": "pdfs/class12/chemistry.pdf" },
+        { "name": "Computer Science", "file": "pdfs/class12/computerscience.pdf" },
+        { "name": "Commerce", "file": "pdfs/class12/commerce.pdf" },
+        { "name": "Economics", "file": "pdfs/class12/economics.pdf" },
+        { "name": "Botany", "file": "pdfs/class12/botany.pdf" },
+        { "name": "Zoology", "file": "pdfs/class12/zoology.pdf" }
+      ]
+    }
+  ]
+}
